@@ -28,3 +28,8 @@ app.listen(PORT,function(){
 app.use(express.json());    
 
 app.post("/user",addUser);
+
+app.use("/",function(req,res){
+    console.log("Test");
+    res.send("Your code has been successfully deployed");
+})
